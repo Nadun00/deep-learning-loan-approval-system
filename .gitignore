@@ -1,0 +1,20 @@
+# Ignore Python cache and venv
+__pycache__/
+venv/
+
+# Ignore model and data files
+*.h5
+*.pkl
+*.csv
+
+# Ignore images and plots
+*.png
+*.jpg
+*.jpeg
+
+# Ignore environment or secret files
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
